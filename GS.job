@@ -1,0 +1,13 @@
+#!/usr/bin/env bash
+#SBATCH --job-name=GpSp
+#SBATCH --output=run_GS.txt
+#SBATCH -n 16
+#SBATCH --ntasks-per-node=16
+#SBATCH --ntasks-per-core=1
+#SBATCH --time 10:00:00   # max runtime hh:mm:ss
+which mpirun
+dftu_bayes_vc-relax.py --br 1 1 --kappa 5 --alpha1 0.75 --alpha2 0.25 \
+	--threshold 0.00001 --urange -10 10 --elements Ga Sb --compounds GaSb \
+	--iteration 300 --uchosen Ga-4p Sb-5p --ustart -0.8 6.9 --bandgaps 0.8422 \
+	--csvfilehandle data_GapSbp.csv --projectors atomic
+

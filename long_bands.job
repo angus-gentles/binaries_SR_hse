@@ -1,0 +1,10 @@
+#!/usr/bin/env bash
+#SBATCH --job-name=long
+#SBATCH --output=jklda.txt
+#SBATCH --exclude=tcad31,tcad42
+#SBATCH -n 16
+#SBATCH --ntasks-per-node=16
+#SBATCH --ntasks-per-core=1
+#SBATCH --time 10:00:00   # max runtime hh:mm:ss
+./long_only.py 
+

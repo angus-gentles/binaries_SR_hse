@@ -1,0 +1,12 @@
+*.tar.gz
+attempt*
+4_dftu_bayes.py
+*.txt
+slurm*
+optimisation_final.py
+*.png
+*.hub*
+*.wfc*
+wfc.*
+*.UPF
+!*_long_final_*.png

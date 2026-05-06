@@ -1,0 +1,33 @@
+&CONTROL
+  calculation = 'scf',
+  outdir = 'tmp_GS',
+  prefix = 'GaSb',
+  pseudo_dir = '/home/gentles/data/pseudos/',
+  restart_mode = 'from_scratch',
+  verbosity = 'high',
+  wf_collect = .TRUE.,
+/
+&SYSTEM
+  celldm(1) = 11.7387,
+  ecutwfc = 160,
+  ibrav = 2,
+  nat = 2,
+  ntyp = 2,
+/
+&ELECTRONS
+/
+&IONS
+/
+&CELL
+/
+ATOMIC_SPECIES
+  Ga  69.7230 Ga.pbe.NC-SR.standard.v0.5.UPF
+  Sb  121.7600 Sb.pbe.NC-SR.standard.v0.5.UPF
+ATOMIC_POSITIONS crystal
+  Ga 0.000000 0.000000 0.000000
+  Sb 0.250000 0.250000 0.250000
+K_POINTS automatic
+  12 12 12 0 0 0
+HUBBARD (ortho-atomic)
+U Ga-4p 3.473109369245213
+U Sb-5p 10.0

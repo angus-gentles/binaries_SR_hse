@@ -1,0 +1,14 @@
+#!/usr/bin/env bash
+#SBATCH --job-name=IpSp
+#SBATCH --output=run_IS.txt
+#SBATCH --exclude=tcad34,tcad42
+#SBATCH -n 16
+#SBATCH --ntasks-per-node=16
+#SBATCH --ntasks-per-core=1
+#SBATCH --time 10:00:00   # max runtime hh:mm:ss
+which mpirun
+dftu_bayes_vc-relax.py --br 1 1 --kappa 5 --alpha1 0.75 --alpha2 0.25 \
+	--threshold 0.00001 --urange -10 10 --elements In Sb --compounds InSb \
+	--iteration 300 --uchosen In-5p Sb-5p --ustart 0.2 8.4 --bandgaps 0.3874 \
+	--csvfilehandle data_InpSbp.csv --projectors atomic
+

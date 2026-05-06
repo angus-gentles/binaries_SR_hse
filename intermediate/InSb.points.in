@@ -1,0 +1,41 @@
+&CONTROL
+  calculation = 'bands',
+  outdir = 'tmp_IS',
+  prefix = 'InSb',
+  pseudo_dir = '/home/gentles/data/pseudos/',
+  restart_mode = 'from_scratch',
+  verbosity = 'high',
+  wf_collect = .TRUE.,
+/
+&SYSTEM
+  celldm(1) = 12.311726767618298,
+  ecutwfc = 160,
+  ibrav = 2,
+  nat = 2,
+  nbnd = 20,
+  ntyp = 4,
+/
+&ELECTRONS
+  mixing_beta = 0.7,
+/
+&IONS
+/
+&CELL
+/
+ATOMIC_SPECIES
+  As  74.9216 As.pbe.NC-SR.standard.v0.5.UPF
+  Ga  69.7230 Ga.pbe.NC-SR.standard.v0.5.UPF
+  In  114.8180 In.pbe.NC-SR.standard.v0.5.UPF
+  Sb  121.7600 Sb.pbe.NC-SR.standard.v0.5.UPF
+ATOMIC_POSITIONS crystal
+  In 0.000000 0.000000 0.000000
+  Sb 0.250000 0.250000 0.250000
+K_POINTS tpiba_b
+3
+  0.5 0.5 0.5 6
+  0.0 0.0 0.0 6
+  0.0 1.0 0.0 1
+
+HUBBARD (atomic)
+U In-5p -1.1010621017394193
+U Sb-5p 3.6719076795404177

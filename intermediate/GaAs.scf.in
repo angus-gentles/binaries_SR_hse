@@ -1,0 +1,33 @@
+&CONTROL
+  calculation = 'scf',
+  outdir = 'tmp_GA',
+  prefix = 'GaAs',
+  pseudo_dir = '/home/gentles/data/pseudos/',
+  restart_mode = 'from_scratch',
+  verbosity = 'high',
+  wf_collect = .TRUE.,
+/
+&SYSTEM
+  celldm(1) = 10.8633,
+  ecutwfc = 160,
+  ibrav = 2,
+  nat = 2,
+  ntyp = 2,
+/
+&ELECTRONS
+/
+&IONS
+/
+&CELL
+/
+ATOMIC_SPECIES
+  As  74.9216 As.pbe.NC-SR.standard.v0.5.UPF
+  Ga  69.7230 Ga.pbe.NC-SR.standard.v0.5.UPF
+ATOMIC_POSITIONS crystal
+  Ga 0.000000 0.000000 0.000000
+  As 0.250000 0.250000 0.250000
+K_POINTS automatic
+  12 12 12 0 0 0
+HUBBARD (ortho-atomic)
+U Ga-4p 0.18805708913144445
+U As-4p 10.0

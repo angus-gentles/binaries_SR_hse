@@ -1,0 +1,33 @@
+&CONTROL
+  calculation = 'scf',
+  outdir = 'tmp_IA',
+  prefix = 'InAs',
+  pseudo_dir = '/home/gentles/data/pseudos/',
+  restart_mode = 'from_scratch',
+  verbosity = 'high',
+  wf_collect = .TRUE.,
+/
+&SYSTEM
+  celldm(1) = 11.6989,
+  ecutwfc = 160,
+  ibrav = 2,
+  nat = 2,
+  ntyp = 2,
+/
+&ELECTRONS
+/
+&IONS
+/
+&CELL
+/
+ATOMIC_SPECIES
+  As  74.9216 As.pbe.NC-SR.standard.v0.5.UPF
+  In  114.8180 In.pbe.NC-SR.standard.v0.5.UPF
+ATOMIC_POSITIONS crystal
+  In 0.000000 0.000000 0.000000
+  As 0.250000 0.250000 0.250000
+K_POINTS automatic
+  12 12 12 0 0 0
+HUBBARD (ortho-atomic)
+U In-5p 0.6405137518389741
+U As-4p 7.560246491901829
